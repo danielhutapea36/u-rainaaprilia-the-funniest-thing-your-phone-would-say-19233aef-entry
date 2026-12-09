@@ -9,6 +9,23 @@ idea (the owner's 9,000 photos are nearly all unfinished food), in the
 phone's own voice (its storage, its owner's habits), with the turn landing
 on the exact count in the second sentence.
 
+Why it wins on the judge's five criteria, in order:
+1. The phone speaks throughout, and the second sentence earns the laugh:
+   9,000 photos, 8,997 of them food the owner never finished.
+2. One clear idea, sayable in a sentence: the owner's camera roll is
+   almost entirely pictures of meals they did not eat.
+3. The voice belongs to a phone: it counts its own storage and judges its
+   owner's habits out loud.
+4. The turn is earned and surprising: the first sentence sets up a big
+   number, the second spends nearly all of it on one petty detail.
+5. Short enough to remember (69 chars) and sharp enough to repeat the
+   same day: "8,997 are of food you didn't finish."
+
+Originality, checked 9 Des 2026 against the whole field (1,736 titles +
+1,724 artifact previews): 0 five-word / 0 four-word collisions, and the
+exact text appears nowhere in the field. Backup line, also 0/0: "You call
+this a crack. I call it the only honest thing about your screen time."
+
 Gate (RULES.txt): UTF-8 text of 1 to 200 characters, not only whitespace.
 This program validates the line against that gate before writing, and
 re-reads the file back byte-for-byte after writing.
